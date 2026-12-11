@@ -7,3 +7,5 @@ C  living room plate, 9:16 1K, refs = 2 pilot frames           node QJhFkG51m2sP
 D  Ep1 Shot 1 still, 9:16 1K, refs = C + A                      node nAh9Ehlj6WbRvCP5XtBO  gen 9WXgt1KoGncFy5Epdnaq  338  → img/D-ep01-shot01.png
    (2K would have cost ≈1,000; adding B as a 3rd reference ≈918 → kept 1K with 2 references)
 TOTAL 866 credits (verified on the account: 243,987 → 244,853 used)
+D2 Shot 1 redo (user-approved 11 Dec): edit of D — woman fainter, face blurred, closer   node JQUHxVqjHHF2FgMwUbPe  gen Qrxh2mENJartMkec3QgJ  216  → img/D2-ep01-shot01.png (v1 kept as img/D-ep01-shot01-v1.png)
+RUNNING TOTAL 1,082 credits
