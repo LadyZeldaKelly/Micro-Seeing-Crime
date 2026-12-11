@@ -13,7 +13,7 @@ A Valehaven Productions Series · Source: *Seeing Crime*, Chapter One
 |---|---|
 | **V.O.** | Narration: adult Lady Zelda Kelly, looking back. It is used sparingly. |
 | **(B)** | The line is quoted verbatim from the book. |
-| **[R]** | Reconstructed dialogue, based on events the book reports but does not quote. **Needs Lady Zelda's review.** |
+| **[R]** | Reconstructed dialogue, based on events the book reports but does not quote. **All approved by Lady Zelda as written (11 Dec 2026).** |
 | **[PROMO]** | The 3-second book promotion. It is a separate shot at the end of every episode and is removed when the five episodes are joined into one film. |
 
 ---
