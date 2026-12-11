@@ -39,7 +39,7 @@ A Valehaven Productions Series · Source: *Seeing Crime*, Chapter One
 
 ### THE FARMER (the husband), unnamed in the book
 - **Who:** owns a farm not far away and knows Grandpa. **Age 52** (stated in the book at sentencing).
-- **⚠ Continuity decision:** the pilot clips show a much younger man in overalls. This guide follows the book's age of 52 unless you choose otherwise.
+- **✔ Confirmed (11 Dec):** he is 52, as in the book. The pilot clips showed a much younger man; do not follow them.
 - **Look:** weathered, sunburnt farmer with thinning dark hair going grey. Sweat-soaked work shirt with the sleeves rolled up, worn work trousers or jeans, work boots. **Always sweating heavily**, far more than the heat explains.
 - **Manner:** agitated, demanding, a little belligerent. He tells instead of asking. Watching, he grows nervous and paranoid. Cornered, he turns rage on Zelda.
 - **Vehicle:** an early-1970s pickup truck, dusty and faded, with the windows rolled down. The **same truck** in Episodes 1, 2, 3 and 4.
@@ -56,7 +56,7 @@ A Valehaven Productions Series · Source: *Seeing Crime*, Chapter One
 - **⚠ Decision on her clothing:** I recommend keeping her clothing **indistinct**, so the pink dress is first seen at the discovery (Episode 5) and the book's order of revelation is kept. Showing it earlier would be a creative liberty.
 
 ### THE COUNTY SHERIFF
-- **Who:** knows Grandpa and calls him by his first name.
+- **Who:** knows Grandpa well. **✔ Confirmed (11 Dec):** Grandpa stays anonymous. His name is never spoken or shown in any episode.
 - **Look:** a design choice, because the book gives none. Mid-40s to 50s. 1970s county sheriff's uniform: tan shirt with a badge and dark brown trousers. He takes his hat off indoors. Duty belt and radio.
 - **Manner:** steady, observant, few words. He looks from Grandpa to Grandma while Zelda talks. He is thorough: he notes the plate, the make and model, and the tyres.
 - **Vehicle:** a 1970s county sheriff's sedan. It arrives without lights or siren.

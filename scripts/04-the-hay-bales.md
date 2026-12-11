@@ -1,20 +1,17 @@
 # EPISODE 4 — "THE HAY BALES"
 MICRO SEEING CRIME · Chapter One: The First Murder · A Valehaven Productions Series
 
-**Opening hook:** Hay bales stacked against a farm building's wall in blazing heat. Zelda and Grandpa see them at the same moment, and both know it is wrong.
+**Opening hook:** The farmer's truck skids to a stop in a cloud of dust and he leaps out, the sheriff right behind him. Everything follows in the order the book tells it.
 **Running time:** about 57 s of drama plus a 3 s [PROMO], 60 s in total.
 **Locations:** L2 the farm (driveway, farmhouse, barn, mechanical building, milk house, tree line); L3 the grandparents' car. Day 2, afternoon.
 **Cast:** ZELDA, GRANDPA, GRANDMA (in the car), THE FARMER, THE SHERIFF.
 
 ---
 
-**SHOT 1 — 00:00–00:03 · EXT. FARM, MECHANICAL BUILDING — DAY 2**
-*HOOK.* Harsh sun. A long, neat stack of hay bales against the outside wall of the machine shed. The shot pushes slowly toward it (the only camera move).
+**SHOT 1 — 00:00–00:03 · EXT. FARM DRIVEWAY — DAY 2**
+*HOOK.* Harsh sun. The farmer's truck skids to a stop in a cloud of dust. He jumps out and hurries into the farmhouse. The sheriff follows so fast he is nearly running.
 
-**SHOT 2 — 00:03–00:06 · EXT. FARM DRIVEWAY — MOMENTS EARLIER (a quick cutback)**
-The farmer's truck skids to a stop. He jumps out and hurries into the farmhouse. The sheriff follows so fast he is nearly running.
-
-**SHOT 3 — 00:06–00:09 · INT./EXT. GRANDPARENTS' CAR**
+**SHOT 2 — 00:03–00:06 · INT./EXT. GRANDPARENTS' CAR**
 Grandpa opens his door.
 
 > **GRANDPA** *(to Grandma)*
@@ -25,8 +22,11 @@ He takes Zelda's hand.
 > **GRANDPA**
 > Come on. We're going around here. **(B)**
 
-**SHOT 4 — 00:09–00:12 · QUICK CUTS ACROSS THE PROPERTY**
+**SHOT 3 — 00:06–00:09 · QUICK CUTS ACROSS THE PROPERTY**
 The big barn. The old milk house, empty, with no cows. The tree line. They don't walk; they look.
+
+**SHOT 4 — 00:09–00:12 · EXT. FARM, MECHANICAL BUILDING**
+A long, neat stack of hay bales against the outside wall of the machine shed. The shot pushes slowly toward it (the only camera move).
 
 **SHOT 5 — 00:12–00:15 · ZELDA AND GRANDPA, TWO-SHOT**
 Both stop. Their eyes land on the hay against the shed. They look at each other. No words: in this heat, no farmer stacks hay against a building.
@@ -92,4 +92,4 @@ Heat shimmer. Total silence. Zelda, Grandpa and the sheriff stand very still, wa
 ### Review notes
 - **[R] lines in this episode:** "Stay in the car" (the book: "My grandfather told my grandmother to remain in the car"); "Move those bales" (the book: "ordered him to remove the bales of hay"); the farmer's excuse (the book: "excuse after excuse"); "Get a shovel" (the book: "ordered the man to retrieve a shovel").
 - **The atmosphere of violent death** is conveyed only through silence, breathing and Zelda's held-back tears. There is no visual effect.
-- **Shot 2 is a short cutback** ("moments earlier") so that the episode can open on the hay. If you'd prefer strict linear order, Shots 2–4 can come first, with the hay revealed at about 0:12.
+- **Strict book order** (confirmed 11 Dec): arrival, car, the look around, then the hay at 0:09. There is no cutback.

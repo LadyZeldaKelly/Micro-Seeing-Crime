@@ -35,7 +35,7 @@ Grey first light. Coffee in three cups, Zelda's included. Bacon sizzles. Nobody 
 Zelda's cup stops halfway to her mouth.
 
 **SHOT 5 — 00:17–00:19 · FRONT DOOR**
-*SOUND:* a knock. Grandpa opens the door. THE SHERIFF takes off his hat and shakes Grandpa's hand, greeting him by his first name (said off mic or cut away from).
+*SOUND:* a knock. Grandpa opens the door. THE SHERIFF takes off his hat and shakes Grandpa's hand warmly, like an old acquaintance. No name is spoken.
 
 **SHOT 6 — 00:19–00:22 · THE SHERIFF**
 He is already studying the tall, slender teenager standing behind her grandfather.
@@ -100,5 +100,5 @@ Her doubt is gone.
 
 ### Review notes
 - **[R] lines in this episode:** "Get me the county sheriff"; "I called the sheriff. He's coming out this morning to talk to you"; "When's he coming back?" (the book says the sheriff "asked when the man was expected to return").
-- The sheriff greeting Grandpa by his first name is not spoken on mic, because the book doesn't give Grandpa's first name. Tell me the name if you'd like it heard.
+- **Grandpa stays anonymous** (confirmed 11 Dec): the sheriff greets him with a handshake, and no name is spoken.
 - The shadow is shown exactly as written: "a shadow in the front seat beside him." It has no features and does not move.

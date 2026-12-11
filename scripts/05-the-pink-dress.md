@@ -59,7 +59,8 @@ Silence. Then Grandpa looks over his shoulder at Zelda in the back seat, gentle.
 
 Zelda manages the smallest nod. Grandma takes Grandpa's hand on the seat.
 
-**SHOT 14 — 00:45–00:51 · CODA: A 1970s COURTROOM, or the empty farm at dusk with fireflies (choose one)**
+**SHOT 14 — 00:45–00:51 · CODA: INT. 1970s COUNTY COURTROOM — MONTHS LATER** *(dramatic licence)*
+Dark wood panelling, tall windows, a ceiling fan turning slowly. The jury foreman stands to read the verdict. THE FARMER (52) stands at the defence table in an ill-fitting suit, seen from behind and in profile; his shoulders drop. In the gallery, the sheriff watches. Zelda is not shown in the courtroom (the book doesn't say she attended).
 
 > **ZELDA (V.O.)**
 > The jury found him guilty on every count. He was sentenced to life in prison without the possibility of parole. **(B)**
@@ -67,7 +68,7 @@ Zelda manages the smallest nod. Grandma takes Grandpa's hand on the seat.
 **SHOT 15 — 00:51–00:57 · ZELDA, AT HER BEDROOM WINDOW AT NIGHT, fireflies in the dark yard**
 
 > **ZELDA (V.O.)**
-> Little did I know I would hear from that sheriff again. It was only the beginning. **(Your approved closing line)**
+> Little did I know I would hear from that sheriff again. It was only the beginning. **(Lady Zelda's closing line, confirmed 11 Dec)**
 
 *CUT TO BLACK.*
 
@@ -84,4 +85,4 @@ Zelda manages the smallest nod. Grandma takes Grandpa's hand on the seat.
 - **Verdict line:** quoted verbatim from the book. The book's chronology puts the trial later, so it plays as a narrated coda.
 - **The closing line:** used exactly as you approved it. The book's printed text reads "Little did I know I would hear / I would hear from that sheriff again", a duplicated phrase that's worth fixing in the manuscript.
 - **The discovery is non-graphic:** shown only at a distance, with the pink dress and bare feet as the visual details. There are no faces and no injuries.
-- **Coda image:** Shot 14 can be a period courtroom (new imagery) or the dusk farm with fireflies (fireflies are in the book that evening). Your choice.
+- **Coda image:** a 1970s courtroom (confirmed 11 Dec), for dramatic purposes. The book doesn't describe the courtroom; the set is a dramatic reconstruction.
