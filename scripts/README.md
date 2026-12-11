@@ -1,5 +1,5 @@
 # Micro Seeing Crime — Chapter One scripts
-Status (11 Dec 2026): five-episode structure APPROVED; screenplays + continuity guide written. Confirmed 11 Dec: farmer is 52 (book); Grandpa stays anonymous (no name spoken); Episode 4 in strict book order; Episode 5 coda = 1970s courtroom + the closing line "Little did I know I would hear from that sheriff again. It was only the beginning." Still open: the [R] lines and the apparition's clothing (recommended: indistinct). NOTHING generated, no credits spent (waiting for the short-drama production skills).
+Status (11 Dec 2026): five-episode structure APPROVED; screenplays + continuity guide written. Confirmed 11 Dec: farmer is 52 (book); Grandpa stays anonymous (no name spoken); Episode 4 in strict book order; Episode 5 coda = 1970s courtroom + the closing line "Little did I know I would hear from that sheriff again. It was only the beginning." Apparition's clothing stays indistinct (confirmed). Still open: Lady Zelda's review of the [R] lines. NOTHING generated, no credits spent (waiting for the short-drama production skills).
 
 | File | Contents |
 |---|---|

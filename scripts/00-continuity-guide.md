@@ -53,7 +53,7 @@ A Valehaven Productions Series · Source: *Seeing Crime*, Chapter One
   4. Only Zelda sees her clearly. Grandpa's looks only imply that he knows.
   5. In the truck (Episode 2) she is only a **soft shadow** in the passenger seat, with no visible features.
   6. Her face stays indistinct apart from the sense that she is looking at Zelda.
-- **⚠ Decision on her clothing:** I recommend keeping her clothing **indistinct**, so the pink dress is first seen at the discovery (Episode 5) and the book's order of revelation is kept. Showing it earlier would be a creative liberty.
+- **✔ Confirmed (11 Dec): her clothing stays indistinct** (soft, blurred, no clear colour), so the pink dress is first seen at the discovery in Episode 5, as in the book.
 
 ### THE COUNTY SHERIFF
 - **Who:** knows Grandpa well. **✔ Confirmed (11 Dec):** Grandpa stays anonymous. His name is never spoken or shown in any episode.
