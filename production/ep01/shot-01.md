@@ -1,6 +1,6 @@
 # Episode 1 · Shot 1: production sheet
 **MICRO SEEING CRIME · Ep 1 "The Woman Behind Him" · 00:00–00:03 (3 s) · the HOOK**
-Status: PLANNED, nothing generated (11 Dec 2026).
+Status: STILL DONE 11 Dec 2026 (steps A–D, 866 credits; see jobs.txt and img/). Next: Lady Zelda reviews, then animates in Higgsfield/Magnific (step E).
 
 ## What the shot must do
 In under 2 seconds, the viewer sees a sweating man barge into a sunlit 1975 living room with a faint woman walking one pace behind him, and nobody reacting to her. That is the hook for the whole series.

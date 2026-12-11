@@ -1,0 +1,9 @@
+Micro Seeing Crime — Episode 1 generation log (ElevenLabs flow Iw7ELaNuAoUyiAqsF2ZD, gpt-image-2.5-sunburst, 1 take each)
+11 Dec 2026 — approved: Shot 1 steps A–D (≈1,250 credits)
+A  farmer reference sheet (age 52), 16:9 1K, text only        node 2Hcq7PML5noj6x75X2ky  gen y7babf4TmFWr7gfUtU5o   95  → img/A-farmer-sheet.png
+B  apparition look test, 1st prompt                            gen cPia9ykMyatIVy6f0Ebv  BLOCKED by moderation, not charged
+B  apparition look test ("double exposure" wording), 16:9 1K   node TZ9yzFk4YyPAS7F7F6ly  gen kQC6goD2zCbZD7rmTBum   95  → img/B-apparition-test.png
+C  living room plate, 9:16 1K, refs = 2 pilot frames           node QJhFkG51m2sP0NCyINFU  gen IB06NdWfT5Zo3t3dKOd2  338  → img/C-livingroom-plate.png
+D  Ep1 Shot 1 still, 9:16 1K, refs = C + A                      node nAh9Ehlj6WbRvCP5XtBO  gen 9WXgt1KoGncFy5Epdnaq  338  → img/D-ep01-shot01.png
+   (2K would have cost ≈1,000; adding B as a 3rd reference ≈918 → kept 1K with 2 references)
+TOTAL 866 credits (verified on the account: 243,987 → 244,853 used)
