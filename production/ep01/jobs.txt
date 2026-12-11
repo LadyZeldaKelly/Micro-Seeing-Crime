@@ -9,3 +9,10 @@ D  Ep1 Shot 1 still, 9:16 1K, refs = C + A                      node nAh9Ehlj6Wb
 TOTAL 866 credits (verified on the account: 243,987 → 244,853 used)
 D2 Shot 1 redo (user-approved 11 Dec): edit of D — woman fainter, face blurred, closer   node JQUHxVqjHHF2FgMwUbPe  gen Qrxh2mENJartMkec3QgJ  216  → img/D2-ep01-shot01.png (v1 kept as img/D-ep01-shot01-v1.png)
 RUNNING TOTAL 1,082 credits
+
+11 Dec 2026 — approved: stills plan Shots 2–16 incl. references, ceiling ≈7,000
+R2 Grandma sheet, 16:9 1K, ref = pilot front-door frame      node oVuYX1FlZzVAa6dZEK2F  gen dA5vmSY0fAswnaeL9fQv  216  → img/R2-grandma-sheet.png
+R3 Grandpa sheet, 16:9 1K, ref = pilot front-door frame      node p7VV4hVkJqBC6WJMixzI  gen 4aivbKTvJN5cwzGpjRox  216  → img/R3-grandpa-sheet.png
+R4 Kitchen plate, 9:16 1K, ref = living room plate C         node pKVzYEJbkDB2tYSn2j1Y  gen VevlgVbsi16BbxAm2iHf  216  → img/R4-kitchen-plate.png
+R1 Zelda (15) — WAITING for Lady Zelda's approved younger portrait
+Stills plan spend so far 648 of ≈7,000 · Ep 1 total 1,730
