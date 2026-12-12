@@ -1,5 +1,6 @@
 # Episode 1: stills plan for Shots 2–16, with cost estimate
 **MICRO SEEING CRIME · Ep 1 "The Woman Behind Him"** · plan written 11 Dec 2026 · NOTHING generated for these shots yet.
+> **SUPERSEDED 12 Dec 2026:** visuals now come from Higgsfield (see CLAUDE.md and higgsfield-shot-sheet.md). The rest of this ElevenLabs plan is cancelled; no more ElevenLabs images without Lady Zelda's explicit approval.
 Shot 1 is APPROVED: img/D2-ep01-shot01.png (redo, 11 Dec).
 
 ## How the stills are made

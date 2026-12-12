@@ -29,3 +29,17 @@ R1 Zelda (15) sheet v4, ref = adult portrait, de-aged, no glasses   node d7p4VYl
 Stills plan spend so far 1,149 of ≈7,000 · Ep 1 total 2,231
    (R1 v4 rejected: "no" → kept as img/R1-zelda15-sheet-v4-rejected.png)
 R1 LOCKED 12 Dec 2026: Lady Zelda's own Higgsfield image ("We will use this") → img/R1-zelda15-LOCKED-higgsfield.png (0 ElevenLabs credits). Reference for every Zelda shot in Eps 1–5. On the flow as node BBrOYP0Vt4GvNd1NQQi8 (asset H1ZbxxrDhX5jCLWwvZJP).
+
+12 Dec 2026 — Shots 2–16 batch 1 (approved "yes with a blue t shirt and jeans the t shirt is not tucked in"), 1 take each, 9:16 1K
+S02 Zelda sofa        refs R1+C       node nXuQpetI8hKyUNFRZ3h7  gen ARvev9v7JHq7cpADgtTO  338  → img/S02-zelda-sofa.png
+S03 Grandpa armchair  refs R3+C       node ixqgQYKV0yMwKKuZ90HS  gen JEFH0adsUldDpC0scNMY  338  → img/S03-grandpa-armchair.png
+S04 Kitchen wide      refs R2+A+R4    node K2e5PJ9isU2uK3zfgvo1  gen KHLbKipB1iWrLaQoXvqx  459  → img/S04-kitchen-wide.png
+S05 Grandma counter   refs R2+R4      node 8A8zUA3SvK58PYzMT5uH  gen IkwTFKxNvqZQcqTr2hdm  338  → img/S05-grandma-counter.png
+S06 Farmer medium     refs A+R4       node 4S5ETNbeoX0ibADSrah3  gen gOiXUt1Bt972ebplYTQQ  338  → img/S06-farmer-medium.png
+S07 Doorway           refs R3+R1+R4   node MA29cYU4bU94IHYhdaqA  gen 9C1x1PIjLdBtYUCzESRA  459  → img/S07-doorway.png
+S11 Farmer exits      refs D2+R3      node BL6I4tncXhwqiGBVxbRY  gen qRUHa1y8ddRyyG2WCNNr  338  → img/S11-farmer-exits.png
+S12 Zelda hands       refs R1+R4      node NKQqEBJTBuqGmWVoOlCJ  gen wfBVtZk6oY6zDdsht1XR  338  → img/S12-zelda-hands.png
+S13 Grandparents      refs R2+R3+R4   node FwUKlzmFmDw6jVD0Ze3D  gen eX6bPT2bEUi8AhpH667q  459  → img/S13-grandparents-table.png
+S14 Zelda at table    refs R1+R4      node GZvUCvPXWevvjNUQdSCF  gen vKZFQbavPxXgwonj5o4d  338  → img/S14-zelda-table.png
+Batch 3,743 · Stills plan spend 4,892 of ≈7,000 · Ep 1 total 5,974
+Lady Zelda then said "wait" and set the NEW RULE (12 Dec): NO ElevenLabs images/video without her explicit approval; visuals move to Higgsfield. Edit nodes for Shots 8, 9, 15, 16 (WX61ZDogjHlOMRIFDBO4, W61VPGpsYP6cr2ndiSfD, nmsTCo8AYFtHz0uTZHJr, XUzU9UCANUDpHrg1wCSI) were created but NEVER run (0 credits). Remaining ElevenLabs stills plan CANCELLED.

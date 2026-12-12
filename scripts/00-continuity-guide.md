@@ -21,10 +21,10 @@ A Valehaven Productions Series · Source: *Seeing Crime*, Chapter One
 ## CHARACTERS
 
 ### ZELDA (15)
-- **Body and face:** 5'9", slender, dark brown hair, brown eyes. Preserve the facial likeness from the APPROVED YOUNGER PORTRAIT exactly. She must read clearly as fifteen: no make-up or only a little, and a teenage face and posture.
-- **Hair:** long, dark brown, worn loose with soft 1970s bangs.
-- **Wardrobe, Episodes 1–2 (day one):** navy short-sleeved crew-neck T-shirt, faded high-waisted denim jeans and canvas sneakers.
-- **Wardrobe, Episodes 2–5 (day two):** the same navy T-shirt and jeans. The book doesn't mention a change, and keeping the costume makes continuity easy. For the night scene in Episode 2 she wears a light cotton nightgown.
+- **Body and face:** 5'9", slender, dark brown hair, brown eyes. **✔ Master reference (12 Dec): the approved Higgsfield image `production/ep01/img/R1-zelda15-LOCKED-higgsfield.png`.** Preserve that facial likeness exactly; never recreate her face from scratch. She must read clearly as fifteen: no make-up or only a little, and a teenage face and posture.
+- **Hair:** as in the master reference: dark brown, shoulder length to just past the shoulders, loose feathered waves, worn down, with soft wispy 1970s bangs.
+- **Wardrobe, Episodes 1–2 (day one):** **✔ Confirmed (12 Dec): plain blue short-sleeved crew-neck T-shirt worn UNTUCKED**, faded high-waisted denim jeans and canvas sneakers.
+- **Wardrobe, Episodes 2–5 (day two):** the same blue T-shirt (untucked) and jeans. The book doesn't mention a change, and keeping the costume makes continuity easy. For the night scene in Episode 2 she wears a light cotton nightgown.
 - **Manner:** watchful and polite ("Yes, sir"). She feels deeply but holds it in: her eyes fill but the tears don't fall. She shakes after the first encounter. At the grave she is frozen and hardly blinks.
 
 ### GRANDMA
