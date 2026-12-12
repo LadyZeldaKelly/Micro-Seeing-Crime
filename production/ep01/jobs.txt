@@ -16,3 +16,7 @@ R3 Grandpa sheet, 16:9 1K, ref = pilot front-door frame      node p7VV4hVkJqBC6W
 R4 Kitchen plate, 9:16 1K, ref = living room plate C         node pKVzYEJbkDB2tYSn2j1Y  gen VevlgVbsi16BbxAm2iHf  216  → img/R4-kitchen-plate.png
 R1 Zelda (15) sheet, 16:9 1K, TEXT ONLY (written from Lady Zelda's teen photo; photo NOT uploaded anywhere)  node NtiAUSQvFsBCIFGf6oU5  gen FQuv0E7VwaTdxdSeghJ0  95  → img/R1-zelda15-sheet.png
 Stills plan spend so far 743 of ≈7,000 · Ep 1 total 1,825
+   (R1 v1 rejected by Lady Zelda: "No not at all" → kept as img/R1-zelda15-sheet-v1-rejected.png)
+   Teen photo as reference: ElevenLabs BLOCKED it (ToS; real photo of a minor) — not charged. Photo removed from the public repo (commit 89638cc).
+R1 Zelda (15) sheet v2, TEXT ONLY, corrected description (dark teased 1970s hair, side bangs, big dark eyes, toothy smile, round face)  node gWNHTBPGVvFsBfs8rDLX  gen zcmYSs32cJErLI6QRpQD  95  → img/R1-zelda15-sheet.png
+Stills plan spend so far 838 of ≈7,000 · Ep 1 total 1,920
