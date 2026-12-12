@@ -14,5 +14,5 @@ RUNNING TOTAL 1,082 credits
 R2 Grandma sheet, 16:9 1K, ref = pilot front-door frame      node oVuYX1FlZzVAa6dZEK2F  gen dA5vmSY0fAswnaeL9fQv  216  → img/R2-grandma-sheet.png
 R3 Grandpa sheet, 16:9 1K, ref = pilot front-door frame      node p7VV4hVkJqBC6WJMixzI  gen 4aivbKTvJN5cwzGpjRox  216  → img/R3-grandpa-sheet.png
 R4 Kitchen plate, 9:16 1K, ref = living room plate C         node pKVzYEJbkDB2tYSn2j1Y  gen VevlgVbsi16BbxAm2iHf  216  → img/R4-kitchen-plate.png
-R1 Zelda (15) — WAITING for Lady Zelda's approved younger portrait
-Stills plan spend so far 648 of ≈7,000 · Ep 1 total 1,730
+R1 Zelda (15) sheet, 16:9 1K, TEXT ONLY (written from Lady Zelda's teen photo; photo NOT uploaded anywhere)  node NtiAUSQvFsBCIFGf6oU5  gen FQuv0E7VwaTdxdSeghJ0  95  → img/R1-zelda15-sheet.png
+Stills plan spend so far 743 of ≈7,000 · Ep 1 total 1,825
