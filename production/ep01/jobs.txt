@@ -28,4 +28,4 @@ Stills plan spend so far 933 of ≈7,000 · Ep 1 total 2,015
 R1 Zelda (15) sheet v4, ref = adult portrait, de-aged, no glasses   node d7p4VYl6sulvxNgQVd9y  gen meQ2gN7norK3Ehx3m7zg  216  → img/R1-zelda15-sheet.png
 Stills plan spend so far 1,149 of ≈7,000 · Ep 1 total 2,231
    (R1 v4 rejected: "no" → kept as img/R1-zelda15-sheet-v4-rejected.png)
-R1 LOCKED 12 Dec 2026: Lady Zelda's own Higgsfield image ("We will use this") → img/R1-zelda15-LOCKED-higgsfield.png (0 ElevenLabs credits). Reference for every Zelda shot in Eps 1–5.
+R1 LOCKED 12 Dec 2026: Lady Zelda's own Higgsfield image ("We will use this") → img/R1-zelda15-LOCKED-higgsfield.png (0 ElevenLabs credits). Reference for every Zelda shot in Eps 1–5. On the flow as node BBrOYP0Vt4GvNd1NQQi8 (asset H1ZbxxrDhX5jCLWwvZJP).
