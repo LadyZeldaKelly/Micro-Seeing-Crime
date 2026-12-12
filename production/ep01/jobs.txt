@@ -27,3 +27,5 @@ Stills plan spend so far 933 of ≈7,000 · Ep 1 total 2,015
    Adult reference: Lady Zelda's current portrait (her request: "remove the glasses and make it look 15"), on the flow as node 9fVwwjuFnqv72d2wM5oz (asset 5nkp7RA7mqZraeUvK2lm). NOT stored in this repo; the temporary branch used to fetch it was overwritten with a placeholder (branch tmp-ref-xq7, deletion not allowed from here).
 R1 Zelda (15) sheet v4, ref = adult portrait, de-aged, no glasses   node d7p4VYl6sulvxNgQVd9y  gen meQ2gN7norK3Ehx3m7zg  216  → img/R1-zelda15-sheet.png
 Stills plan spend so far 1,149 of ≈7,000 · Ep 1 total 2,231
+   (R1 v4 rejected: "no" → kept as img/R1-zelda15-sheet-v4-rejected.png)
+R1 LOCKED 12 Dec 2026: Lady Zelda's own Higgsfield image ("We will use this") → img/R1-zelda15-LOCKED-higgsfield.png (0 ElevenLabs credits). Reference for every Zelda shot in Eps 1–5.
