@@ -20,3 +20,6 @@ Stills plan spend so far 743 of ≈7,000 · Ep 1 total 1,825
    Teen photo as reference: ElevenLabs BLOCKED it (ToS; real photo of a minor) — not charged. Photo removed from the public repo (commit 89638cc).
 R1 Zelda (15) sheet v2, TEXT ONLY, corrected description (dark teased 1970s hair, side bangs, big dark eyes, toothy smile, round face)  node gWNHTBPGVvFsBfs8rDLX  gen zcmYSs32cJErLI6QRpQD  95  → img/R1-zelda15-sheet.png
 Stills plan spend so far 838 of ≈7,000 · Ep 1 total 1,920
+   (R1 v2 rejected by Lady Zelda: "the hair is way off" → kept as img/R1-zelda15-sheet-v2-rejected.png)
+R1 Zelda (15) sheet v3, TEXT ONLY, description from the larger teen photo (long full dark ringlet curls, curly side bangs, oval face, almond eyes, wide smile)  node NJ2O0UwVLscDrsUACD9H  gen aa2BSWPoMrYOIcUMXpdF  95  → img/R1-zelda15-sheet.png
+Stills plan spend so far 933 of ≈7,000 · Ep 1 total 2,015
