@@ -10,7 +10,7 @@ Written 14 Dec 2026 from the corrected manuscript (Zelda is 17).
 
 ---
 
-## Episode 1 — The Sheriff Calls Again (≈121 words · ≈50 s)
+## Episode 1 — The Sheriff Calls Again (≈134 words · ≈54 s)
 **HOOK:** Two years after the murder, the same sheriff called again. A young man had vanished.
 
 **V.O.:** It was Memorial Day weekend in 1977. The sheriff wondered whether I might be able to help.
@@ -27,7 +27,7 @@ By the time I became involved, Jeff had been missing for nearly five days.
 
 ---
 
-## Episode 2 — Maps on the Kitchen Table (≈143 words · ≈58 s)
+## Episode 2 — Maps on the Kitchen Table (≈131 words · ≈52 s)
 **HOOK:** Before trying to sense anything, I asked for maps, his car, and something he had owned.
 
 **V.O.:** Before I ever attempted to sense where he might be, I wanted to understand the world in which he had last been seen.
@@ -40,7 +40,7 @@ For the next two days, my grandparents and I worked steadily at the kitchen tabl
 
 ---
 
-## Episode 3 — The Pendulum (≈137 words · ≈56 s)
+## Episode 3 — The Pendulum (≈144 words · ≈58 s)
 **HOOK:** My grandfather handed me a pendulum. The moment I held it, it began to move.
 
 **V.O.:** My grandfather never considered himself a psychic… Throughout the years, farmers from several surrounding counties had asked him to locate underground waterways before drilling wells or planning new fields.
@@ -55,7 +55,7 @@ As the hours passed, a pattern slowly began to emerge… Each time we started ov
 
 ---
 
-## Episode 4 — The Shoreline (≈125 words · ≈50 s)
+## Episode 4 — The Shoreline (≈128 words · ≈51 s)
 **HOOK:** We went to the lake. Jeff's car was still parked exactly where he had left it.
 
 **V.O.:** His parents had deliberately chosen not to move it… It was not really about preserving a car. It was about preserving hope.
@@ -70,7 +70,7 @@ The lake appeared perfectly calm, disturbed only by the occasional ripple moving
 
 ---
 
-## Episode 5 — "He's in the Water" (≈131 words · ≈53 s)
+## Episode 5 — "He's in the Water" (≈138 words · ≈55 s)
 **HOOK:** That night, back at the kitchen table, the same words kept repeating in my mind.
 
 **V.O.:** I held the pendulum over the roads one more time… No matter how many times we started over, however, the answers remained remarkably consistent.
@@ -87,7 +87,7 @@ The hours seemed to pass almost without movement… Every change in the sound of
 
 ---
 
-## Episode 6 — Found (≈128 words · ≈52 s)
+## Episode 6 — Found (≈135 words · ≈54 s)
 **HOOK:** Through the binoculars, we watched the crew pull in the dragging lines.
 
 **V.O.:** A few moments later, through those binoculars, we saw what none of us had wanted to see. Jeff's body slowly emerged from beneath the surface.
@@ -104,7 +104,7 @@ The cries that followed from the shoreline are something I have never forgotten.
 
 ---
 
-## Episode 7 — A Closer Look (≈125 words · ≈50 s)
+## Episode 7 — A Closer Look (≈129 words · ≈52 s)
 **HOOK:** After days of searching, everything went quiet. Then someone knocked at the door.
 
 **V.O.:** The days following Jeff's discovery were unusually quiet… That quiet did not last very long.
@@ -119,7 +119,7 @@ Only a few minutes later, the telephone rang. It was the sheriff.
 
 ---
 
-## Episode 8 — The Truth Surfaces (≈143 words · ≈58 s)
+## Episode 8 — The Truth Surfaces (≈148 words · ≈59 s)
 **HOOK:** The detective's questions stopped. But the investigation into Jeff's death did not.
 
 **V.O.:** My grandfather immediately contacted the family's attorney… Fortunately, nothing ever did.
